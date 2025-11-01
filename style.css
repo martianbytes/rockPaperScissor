@@ -1,0 +1,78 @@
+/* Base scaling */
+html {
+  font-size: 62.5%; /* 1rem = 10px */
+}
+
+body {
+  font-family: sans-serif;
+  background: linear-gradient(135deg, #f3f3f3, #e3e3e3);
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Game container */
+.game-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 120rem;
+  width: 100%;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Buttons */
+.play-game {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 2rem 4rem;
+  font-size: 8rem;
+  background: #fff;
+  border: 0.4rem solid #ccc;
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.1);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Result */
+.result {
+  font-size: 6rem;
+  font-weight: bold;
+  margin-top: 4rem;
+  text-align: center;
+  white-space: pre-line; 
+}
+
+@media (max-width: 50rem) {
+  html {
+    font-size: 50%; /* smaller base font */
+  }
+
+  button {
+    font-size: 5rem;
+    padding: 1.5rem 3rem;
+  }
+
+  .result {
+    font-size: 4rem;
+  }
+}
